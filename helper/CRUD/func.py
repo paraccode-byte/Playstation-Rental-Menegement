@@ -72,4 +72,12 @@ def update_prop_list():
     with open('./data/prop.update.txt', 'r', encoding='utf-8') as file:
         return file.read()
 
+def header(t):
+    with open('./data/header_crud.txt', 'r', encoding='utf-8') as file:
+        result = file.read().replace('TEXT', t)
+        return result
 
+def footer(t):
+    with open('./data/footer_crud.txt', 'r', encoding='utf-8') as file:
+        result = file.read().replace('TEXT', t)
+        return result 

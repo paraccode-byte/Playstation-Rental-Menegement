@@ -16,6 +16,7 @@ def financial_report():
         os.system('cls' if os.name == 'nt' else 'clear')
         data_user = read_data('user')
         data_finance = read_data("finance")
+        
         time_wita = datetime.now(ZoneInfo("Asia/Makassar")).strftime("%d-%m-%Y %H:%M:%S %Z")
         duration = []
         for i in data_user: duration.append(i['duration'])
